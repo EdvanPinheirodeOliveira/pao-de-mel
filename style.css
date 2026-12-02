@@ -119,7 +119,8 @@ h2 {
 .produto img {
   width: 100%;
   height: 180px;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
   border-radius: 15px;
   margin-bottom: 15px;
 }
