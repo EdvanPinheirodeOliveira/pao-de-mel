@@ -286,3 +286,91 @@ footer {
     transform: scale(1.15);
 }
 
+
+/* CARD ESPECIAL - MINI PÃES DE MEL */
+
+.produto-destaque {
+  background: linear-gradient(135deg, #fff8f0, #f5e5d3);
+  border: 2px solid #b98550;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+}
+
+.produto-destaque img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 280px;
+  object-fit: contain;
+  border-radius: 20px;
+  margin: 0 auto 20px;
+}
+
+.etiqueta-especial {
+  display: inline-block;
+  background-color: #8b542f;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.produto-destaque h3 {
+  font-size: 28px;
+  color: #6b3e26;
+  margin-bottom: 15px;
+}
+
+.eventos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.eventos span {
+  background-color: #ffffff;
+  color: #6b3e26;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.eventos i {
+  color: #b98550;
+  margin-right: 5px;
+}
+
+.orcamento {
+  font-size: 18px;
+  font-weight: bold;
+  color: #6b3e26;
+  margin: 20px 0;
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 768px) {
+
+  .produto-destaque {
+    padding: 15px;
+  }
+
+  .produto-destaque img {
+    max-height: 210px;
+  }
+
+  .produto-destaque h3 {
+    font-size: 22px;
+  }
+
+  .eventos span {
+    font-size: 12px;
+    padding: 10px 5px;
+  }
+
+}
