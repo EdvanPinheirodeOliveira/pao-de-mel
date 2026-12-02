@@ -280,3 +280,7 @@ footer {
 .btn-facebook:hover {
     transform: scale(1.15);
 }
+
+.card img.foto-brigadeiro {
+  object-position: center 75%;
+}
