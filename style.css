@@ -117,13 +117,17 @@ h2 {
 }
 
 .produto img {
-  width: 100%;
-  height: 180px;
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 210px;
   object-fit: contain;
   object-position: center;
   border-radius: 15px;
-  margin-bottom: 15px;
+  margin: 0 auto 15px;
 }
+
 
 .produto h3 {
   margin-bottom: 10px;
